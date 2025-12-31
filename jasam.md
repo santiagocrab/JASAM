@@ -294,6 +294,7 @@ This approach offers:
 
 #### 4.8.3 System Architecture Flow
 
+```mermaid
 sequenceDiagram
     autonumber
 
@@ -316,7 +317,6 @@ sequenceDiagram
         ESP32->>Browser: Send JSON gesture response
         Browser->>Browser: Update UI & speak output
     end
-
 ```
 
   
